@@ -1,0 +1,182 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.head{
+    /* background-color: rgb(225, 118, 118); */
+    color: whitesmoke;
+    position: sticky;
+    top: 0;
+    display:flex;
+    z-index: 1;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.head h1{
+    padding-top: 10px;
+    padding-left: 80px;
+    color: rgb(45, 45, 243);
+}
+
+.nav{
+    margin-right: 30px;
+}
+
+
+.nav ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+li{
+    padding: 20px;
+}
+
+.menu{
+    background: transparent;
+    border: none;
+    color: whitesmoke;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* ................................................................................. */
+
+/* .dropdown-menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: black;
+    color: white;
+    list-style: none;
+    padding: 0;
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+.nav ul li a:hover{
+    background: #333;
+}
+
+.nav ul li{
+    position: relative;
+} */
+
+/* ..................................................................................... */
+
+.Get{
+    padding: 5px 8px;
+    margin-bottom: 5px;
+    border: none;
+    border-radius: 30px;
+    background-color: rgb(64, 64, 224);
+}
+
+/* NavBar Finished */
+
+/* .main-container{
+    background-image: url('./blue\ background.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: white;
+} */
+
+body{
+    background-image: url(./blue\ background.jpg);
+    background-size: cover;
+    
+    color: whitesmoke;
+
+}
+
+sup{
+    font-size: 15px;
+    background-color: blue;
+    color: white;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+.content{
+    display: flex;
+    margin-top:80px ;
+    height: 200vh;
+    
+
+}
+
+.img{
+    width: 40%;
+    height: 70vh;
+    margin-left: 60px;
+
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background-blend-mode: overlay;
+    border-radius: 10px;
+}
+
+.text{
+    width: 70%;
+    padding-top: 80px;
+    padding-left: 80px;
+
+
+}
+
+span{
+    color: blue;
+    font-size: 45px;
+}
+
+.icons i{
+    padding-right: 3px;
+}
+
+.text h1,p,button{
+    margin-bottom: 20px;
+}
+
+.text h1{
+    font-size: 60px;
+    line-height: 50px;
+}
+
+.text button{
+    padding: 10px 15px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 30px;
+    background-color: rgb(64, 64, 224);
+    color: white;
+    font-size: 16px;
+}
+
+.logo{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 30px;
+    right: 50px;
+}
